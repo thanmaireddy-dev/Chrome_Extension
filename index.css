@@ -1,0 +1,107 @@
+
+body {
+    margin: 0;
+    padding: 14px;
+    min-width: 360px;
+    background: linear-gradient(180deg, #ffe6f0, #fff);
+    font-family: 'Poppins', sans-serif;
+    color: #4a2c3a;
+}
+input {
+    width: 100%;
+    padding: 10px 12px;
+    box-sizing: border-box;
+    border-radius: 10px;
+    border: 2px solid #f3b6cc;
+    outline: none;
+    font-size: 14px;
+    margin-bottom: 10px;
+}
+
+input:focus {
+    border-color: #e75480;
+    box-shadow: 0 0 0 3px rgba(231, 84, 128, 0.15);
+}
+
+button {
+    width: 100%;
+    margin-top: 8px;
+    padding: 10px;
+    border-radius: 10px;
+    border: none;
+    font-weight: 600;
+    font-size: 13px;
+    cursor: pointer;
+    transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+#input-btn,
+#tab-btn {
+    background: #e75480;
+    color: white;
+}
+
+#input-btn:hover,
+#tab-btn:hover {
+    transform: translateY(-1px);
+    box-shadow: 0 6px 14px rgba(231, 84, 128, 0.3);
+}
+
+#delete-btn {
+    background: #fff;
+    color: #e75480;
+    border: 2px dashed #f3b6cc;
+    margin-top: 12px;
+}
+
+#delete-btn:hover {
+    background: #ffe6f0;
+}
+
+ul {
+    list-style: none;
+    padding: 0;
+    margin-top: 18px;
+}
+
+li {
+    background: white;
+    border-radius: 12px;
+    padding: 10px 12px;
+    margin-bottom: 10px;
+    box-shadow: 0 6px 16px rgba(0,0,0,0.08);
+    transition: transform 0.15s ease;
+}
+
+li:hover {
+    transform: translateY(-2px);
+}
+
+
+a {
+    text-decoration: none;
+    color: #e75480;
+    font-size: 13px;
+    word-break: break-all;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+li {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+li input[type="checkbox"] {
+    accent-color: #e75480;
+    width: 16px;
+    height: 16px;
+    cursor: pointer;
+}
+
+li.completed a {
+    text-decoration: line-through;
+    opacity: 0.6;
+}
